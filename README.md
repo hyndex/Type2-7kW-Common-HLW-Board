@@ -1,0 +1,1 @@
+# Type2-7kW-Common-HLW-Board
